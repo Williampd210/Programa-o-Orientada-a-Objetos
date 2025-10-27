@@ -1,0 +1,55 @@
+Imagine que você está desenvolvendo um sistema de gerenciamento de uma biblioteca. Neste sistema, é necessário modelar livros, autores, usuários, empréstimos e devoluções. Cada livro possui informações como título, autor e gênero. Os autores têm nome, nacionalidade e obras publicadas. Os usuários da biblioteca têm nome, idade e histórico de empréstimos. Os empréstimos registram a data de retirada e devolução, além do livro e usuário envolvidos.
+
+ 
+
+Com base no cenário descrito, analise qual paradigma de programação seria mais indicado para implementar o sistema de gerenciamento da biblioteca:
+
+
+a) programação estruturada
+b) programação imperativa
+c) programação orientada a objetos ou
+d) programação funcional
+
+Letra C
+
+ 
+
+Programação Estruturada: Neste paradigma, o foco estaria em criar uma estrutura de dados e funções procedurais para manipular essas entidades. Embora seja possível criar objetos que representem as entidades, a interação entre eles seria mais limitada e menos natural.
+
+Programação Imperativa: Semelhante a programação estruturada, a programação imperativa também se concentraria em descrever os passos necessários para manipular as entidades do sistema. A interação entre objetos seria possível, mas não seria o foco principal.
+
+Programação Funcional: Embora seja possível implementar o sistema de gerenciamento da biblioteca usando programação funcional, este paradigma não seria o mais adequado, pois a ênfase estaria em transformações de dados e funções puras, em vez de na modelagem e interação entre objetos.
+
+Portanto, considerando a estrutura e as interações entre as entidades do sistema, a Programação Orientada a Objetos (POO)seria a escolha mais indicada para implementar o sistema de gerenciamento da biblioteca, pois permite uma modelagem mais natural e eficiente das entidades e suas interações.
+
+Classes do diagrama e tipos de propriedades:
+
+Pessoa: 
+	nome: string
+	lista de livros: Livro[] (array de objetos do tipo Livro)
+
+Empréstimo:
+	data de retirada: Date
+	data de devolução: Date
+	livro: Livro
+	usuário: Usuário
+Usuário:
+	idade: int
+	histórico de empréstimos: Emprestimo[](array de objetos do tipo Empréstimo)
+Livro:
+	titulo: string
+	autor: Autor
+	gênero: string
+Autor: 
+	nacionalidade: string
+
+Relações:
+
+1 Autor é 1 pessoa
+1 usuário é 1 pessoa
+1 Livro possui 1 Autor principal.
+Cada Autor pode escrever N Livros.
+Cada Livro pode ser emprestado N vezes mas não pode estar em mais de 1 empréstimo por vez.
+Cada Usuário pode realizar N Empréstimos por vez.
+Cada Empréstimo envolve pelo menos 1 Livro e apenas 1 Usuário.
+
